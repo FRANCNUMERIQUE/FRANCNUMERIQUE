@@ -4,4 +4,4 @@
 🤝 Je cherche à collaborer sur des projets liés à la finance décentralisée.  
 📫 Comment nous rejoindre : [FRANC NUMÉRIQUE FRE](https://francnumerique.org/)  
 🔤 Pronoms : AliasVaVa  
-🎉 Fait amusant : le développement de la WebApp est active et en Beta (https://www.francnumerique.com) 🚀
+🎉 Fait amusant : le développement de la WebApp PROCHAINEMENT 🚀
